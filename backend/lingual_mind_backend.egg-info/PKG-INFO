@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: lingual-mind-backend
+Version: 0.1.0
+Summary: Backend for RAG-powered Language Learning App
+Requires-Python: >=3.10
+Requires-Dist: fastapi>=0.109.0
+Requires-Dist: uvicorn>=0.27.0
+Requires-Dist: langchain>=0.1.0
+Requires-Dist: langchain-openai>=0.0.5
+Requires-Dist: langchain-community>=0.0.16
+Requires-Dist: langgraph>=0.0.10
+Requires-Dist: chromadb>=0.4.22
+Requires-Dist: pydantic>=2.6.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: sqlmodel>=0.0.14
